@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.lanterne",
   "repo": "NDesumeur/neodex-plugin-lanterne",
-  "version": "1.3.0",
-  "sha256": "1c76accd432b6eab1f9df7062568810859b7d03da88d354be4b591ca20f9b89c",
-  "approvedAt": "2026-11-25T17:16:43.141Z",
+  "version": "1.3.1",
+  "sha256": "04eb51cb59b3c117efa6718b825bad4cff0416a7819be783bc5fa0fa905a3945",
+  "approvedAt": "2026-12-03T13:21:54.726Z",
   "neobase": ">=4.0.0",
-  "signature": "aUp672oV5n+Nuh3mxVvsje6X2LShRtB+uVyB4fcpF0z9rb4oq4Fz7vijT6IynxU9Zqx6uOC/tK1PoBC5t3HtCg=="
+  "signature": "lk2V5r+DtkUf37U+KDgeVyFE9NVJPX9lmkwRpncAzubkipFJIiVCUscozb9C85Gc0YEk/wxwxW++TvQmvZw3AA=="
 }
